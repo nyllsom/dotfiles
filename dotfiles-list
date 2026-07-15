@@ -1,0 +1,7 @@
+~/.tmux.conf
+~/.vimrc
+~/.zshrc
+~/.config/conky
+~/.config/fontconfig
+~/.local/bin/kitty-fcitx
+~/.local/share/nautilus-python/extensions/open-tools.py
